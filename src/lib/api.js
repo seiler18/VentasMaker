@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 import { API_URL } from '../config.js'
 
 /* Cliente del backend de Apps Script.

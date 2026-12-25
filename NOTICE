@@ -1,0 +1,20 @@
+VentasMaker
+Copyright (C) 2026 Jesús Seiler (https://github.com/seiler18)
+
+Este programa es software libre bajo la GNU Affero General Public License,
+versión 3 o posterior (archivo LICENSE), o bajo una licencia comercial del
+autor (LICENCIA-COMERCIAL.md), a elección de quien lo use.
+
+Término adicional según la sección 7(b) de la AGPL-3.0: toda copia o versión
+modificada debe conservar este aviso y el crédito «VentasMaker — creado por
+Jesús Seiler» en su documentación y, si la tiene, en la pantalla «Acerca de».
+
+Las fotos, los nombres y los precios de los productos (`public/`, salvo el icono, y
+`scraping/productos_treinta.json`) son datos de la tienda que usa el programa.
+No están cubiertos por esta licencia y no se pueden reutilizar.
+
+Componentes de terceros, con su propia licencia:
+- @zxing/browser y @zxing/library: MIT y Apache-2.0.
+- JsBarcode (Johan Lindell): MIT.
+- Vite: MIT.
+- Skill playwright-cli (`.claude/skills/playwright-cli`), de Microsoft: Apache-2.0.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Diálogo para buscar y elegir un producto. Devuelve una promesa con el
    producto elegido, o null si se cierra sin elegir. */
 import { html, pintar, $ } from '../lib/dom.js'

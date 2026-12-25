@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Configuración del front.
 
    API_URL es la URL /exec de la aplicación web de Apps Script (ver README,

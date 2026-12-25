@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 const DIAS = ['dom', 'lun', 'mar', 'mie', 'jue', 'vie', 'sab']
 const NOMBRES = { lun: 'Lunes', mar: 'Martes', mie: 'Miércoles', jue: 'Jueves', vie: 'Viernes', sab: 'Sábado', dom: 'Domingo' }
 

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Verificador previo al build (va dentro de `npm run build`, así que un
    fallo rompe el deploy en vez de llegar a producción).
 

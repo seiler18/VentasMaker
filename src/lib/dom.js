@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Plantillas HTML con escape automático.
 
    Todo lo que llega de la hoja (nombres, descripciones, notas) lo pudo

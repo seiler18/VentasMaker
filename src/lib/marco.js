@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Anti-clickjacking. GitHub Pages no permite la cabecera
    `Content-Security-Policy: frame-ancestors` ni `X-Frame-Options`, y la CSP
    en <meta> ignora frame-ancestors. Así que si la página se carga dentro de

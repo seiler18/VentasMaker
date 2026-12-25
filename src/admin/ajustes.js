@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* AJUSTES — datos de la tienda (los que ve el catálogo) y la clave propia. */
 import { html, crudo, pintar, $ } from '../lib/dom.js'
 import { aviso, conBoton, celebrar, panelError, sacudir } from '../lib/efectos.js'

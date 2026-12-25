@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Confirmaciones, errores y esperas: que cada acción tenga respuesta visible.
 
    - aviso()       mensaje breve abajo, con icono y barra de tiempo.

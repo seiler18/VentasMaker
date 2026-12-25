@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Estado compartido del panel: la sesión y la copia local del inventario.
 
    Las vistas leen productos de aquí en vez de pedirlos cada vez: escanear

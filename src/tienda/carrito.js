@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Carrito del visitante. Vive en localStorage porque es una comodidad de
    quien navega (que no se pierda al recargar), no un dato del negocio: el
    pedido real se reserva en el servidor (retiro) o se cierra por WhatsApp

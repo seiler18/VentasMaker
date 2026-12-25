@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 // Banco de pruebas de backend/Code.gs con simulaciones mínimas de Apps Script.
 import fs from 'node:fs'
 import vm from 'node:vm'

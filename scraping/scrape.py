@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Jesús Seiler — VentasMaker
+# SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 # Descarga el catálogo público de catalogo.treinta.co/monik10 (datos de la propia tienda).
 import json, subprocess, os, re, urllib.request, time
 STORE="b1858c00-5648-46cd-bf2b-1cbde2385c93"

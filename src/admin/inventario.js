@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* INVENTARIO — alta, edición y ajustes de stock.
 
    El stock NO se edita en la ficha del producto: se cambia con un ajuste

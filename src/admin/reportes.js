@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* REPORTES — ventas por día, semana, mes y año.
 
    El cálculo lo hace el servidor sobre la hoja Ventas (las anuladas no

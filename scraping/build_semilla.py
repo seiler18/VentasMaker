@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Jesús Seiler — VentasMaker
+# SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 # Convierte el scraping de treinta.co en la semilla del catálogo propio.
 # Salida: ../public/data/catalogo.json (lo lee el front si el backend no está
 # configurado, y lo importa el Apps Script con importarSemilla()).

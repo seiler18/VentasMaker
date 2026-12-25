@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* USUARIOS — quién puede entrar al panel.
 
    admin: todo. vendedor: vender y ver sus ventas del día; no ve costos, no

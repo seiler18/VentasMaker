@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* ETIQUETAS — imprime códigos de barras para lo que no trae uno.
 
    Casi toda la ropa de la tienda no tiene código de fábrica. Cada producto

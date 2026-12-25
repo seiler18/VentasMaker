@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Foto del catálogo para publicar con el sitio (va dentro de `npm run build`).
 
    El catálogo se pinta al instante con esta foto (public/data/vivo.json,

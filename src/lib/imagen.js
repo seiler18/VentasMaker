@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Jesús Seiler — VentasMaker
+// SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-VentasMaker-Comercial
+
 /* Resuelve la ruta de imagen de un producto a una URL segura.
 
    Solo se aceptan dos orígenes, los mismos que valida el backend y los mismos
