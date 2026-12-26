@@ -37,10 +37,10 @@ function csp() {
   }
 }
 
-/* base = "/NOMBRE-DEL-REPO/" porque se publica en jesusseiler.com/VentasMaker/.
-   Con un dominio propio pasaría a ser '/'. */
+/* '/' porque tiene subdominio propio (ventas.jesusseiler.com): así el panel no
+   comparte origen con los demás sitios de la cuenta (M5 de SECURITY.md). */
 export default defineConfig({
-  base: '/VentasMaker/',
+  base: '/',
   plugins: [csp()],
   build: {
     rollupOptions: {

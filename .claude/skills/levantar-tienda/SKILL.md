@@ -36,10 +36,11 @@ Cada tienda en su **propio origen**. Si se publica como otro proyecto de
 y un fallo en cualquiera puede leer la sesión del panel (hallazgo M5 de
 `SECURITY.md`). En orden de preferencia:
 
-1. Dominio propio de la tienda (p. ej. `nombretienda.cl`) → `base: '/'`.
+1. Dominio propio de la tienda (p. ej. `nombretienda.cl`), o un subdominio
+   gratis de `jesusseiler.com` (lo que hace VentasMaker) → `base: '/'`.
 2. Organización de GitHub gratuita solo para la tienda
    (`nombretienda.github.io`, repo con ese nombre) → `base: '/'`.
-3. Como proyecto de `seiler18` (lo que hace VentasMaker hoy) →
+3. Como proyecto de `seiler18` →
    `base: '/NOMBRE-REPO/'`. Aceptable solo si el usuario lo decide sabiendo lo
    anterior.
 

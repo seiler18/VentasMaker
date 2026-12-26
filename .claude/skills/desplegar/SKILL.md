@@ -64,7 +64,7 @@ git push origin main
 ```bash
 gh run list --limit 3
 gh run watch
-URL="https://jesusseiler.com/VentasMaker/"
+URL="https://ventas.jesusseiler.com/"
 curl -s -o /dev/null -w "catálogo: %{http_code}\n" "$URL"
 curl -s -o /dev/null -w "panel:    %{http_code}\n" "${URL}admin.html"
 JS=$(curl -s "$URL" | grep -o 'assets/[^"]*\.js' | head -1)

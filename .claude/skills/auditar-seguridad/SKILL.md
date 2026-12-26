@@ -80,5 +80,5 @@ manos de la dueña» de `SECURITY.md`):
 
 - **Editar la hoja = ser admin** (M4): el script vive en la hoja. Compartirla
   solo como *Lector* con quien no sea admin.
-- **Origen compartido** (M5) mientras la tienda viva en `jesusseiler.com`.
+- **Origen propio** (M5): que en el subdominio de la tienda no se publique nada más.
 - **Verificación en dos pasos** en la cuenta de Google dueña y en GitHub.

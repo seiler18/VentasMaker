@@ -86,7 +86,7 @@ Pages. `npm ci --ignore-scripts`, `npm audit`, acciones fijadas por SHA.
 | M2 | Media | Cambiar rol/clave no cerraba todas las sesiones | **Corregido** (versión de cuenta) |
 | M3 | Media | DoS por login con usuarios inventados; Registro sin límite | **Corregido** (freno global, sin registro de inexistentes, Registro recortado a 5000 filas cada noche) |
 | M4 | Media | Quien pueda **editar** la hoja controla el backend | **Riesgo aceptado, documentado** — ver abajo |
-| M5 | Media | Origen compartido `jesusseiler.com` | **Pendiente** — ver abajo |
+| M5 | Media | Origen compartido con los demás sitios de la cuenta | **Corregido** (2026-12-26): subdominio propio, `ventas.jesusseiler.com` |
 | L1 | Baja | Un tercero puede bloquear el login 15 min con 5 fallos | Aceptado: las sesiones abiertas siguen; el freno global lo acota |
 | L2 | Baja | Texto en la celda de stock saltaba la validación | **Corregido** |
 | L3 | Baja | «Nuevo usuario» con nombre existente pisaba la cuenta | **Corregido** |
@@ -105,12 +105,9 @@ Pages. `npm ci --ignore-scripts`, `npm audit`, acciones fijadas por SHA.
    `restablecerAdmin` o cambiarse el rol a mano. Editar la hoja = ser admin. Para
    quien solo deba mirar: permiso de **lector**. Los vendedores usan el panel, no
    la hoja.
-2. **Origen propio (M5).** `jesusseiler.com` es el mismo origen de todos los
-   demás proyectos Pages de esa cuenta; un fallo en cualquiera de ellos podría
-   leer la sesión del panel. Solución: un dominio propio (p. ej.
-   `aleventas.cl`, ~$10.000/año) o una organización de GitHub gratuita solo para
-   la tienda (`aleventas.github.io`). Hasta entonces, no publicar en esa cuenta
-   código de terceros sin revisar.
+2. **Origen propio (M5): resuelto.** La tienda vive en `ventas.jesusseiler.com`,
+   así que un fallo en otro sitio de la cuenta ya no puede leer la sesión del
+   panel. No publicar nada más en ese subdominio.
 3. Activar la **verificación en dos pasos** en la cuenta de Google dueña de la
    hoja y en la cuenta de GitHub: quien entra a cualquiera de las dos controla el
    sistema completo.

@@ -4,8 +4,8 @@ Reemplazo propio de `catalogo.treinta.co/monik10`, sin mensualidad:
 
 | Pieza | Dónde vive | Costo |
 |---|---|---|
-| **Catálogo público** (buscar, categorías, carrito, reserva para retiro con número de pedido, despacho por WhatsApp; con sesión, **modo caja**) | GitHub Pages — `https://jesusseiler.com/VentasMaker/` | $0 |
-| **Panel de administración** (vender con escáner, inventario, reportes, etiquetas, usuarios) | `https://jesusseiler.com/VentasMaker/admin.html` | $0 |
+| **Catálogo público** (buscar, categorías, carrito, reserva para retiro con número de pedido, despacho por WhatsApp; con sesión, **modo caja**) | GitHub Pages — `https://ventas.jesusseiler.com/` | $0 |
+| **Panel de administración** (vender con escáner, inventario, reportes, etiquetas, usuarios) | `https://ventas.jesusseiler.com/admin.html` | $0 |
 | **Base de datos + API** | Una hoja de Google Sheets + Apps Script | $0 |
 
 ```
