@@ -37,7 +37,7 @@ function csp() {
   }
 }
 
-/* base = "/NOMBRE-DEL-REPO/" porque se publica en seiler18.github.io/VentasMaker/.
+/* base = "/NOMBRE-DEL-REPO/" porque se publica en jesusseiler.com/VentasMaker/.
    Con un dominio propio pasaría a ser '/'. */
 export default defineConfig({
   base: '/VentasMaker/',

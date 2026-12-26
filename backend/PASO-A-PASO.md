@@ -138,7 +138,7 @@ ves eso, el backend funciona.
 
 Cuando el programador te confirme que conectó el enlace:
 
-1. Entra a <https://seiler18.github.io/VentasMaker/admin.html>.
+1. Entra a <https://jesusseiler.com/VentasMaker/admin.html>.
 2. Usuario **`admin`** y la **clave inicial** del paso 6.
 3. El panel te pedirá **cambiar la clave**: elige una de al menos 10 caracteres,
    con letras y números, que no uses en ningún otro sitio.

@@ -937,7 +937,7 @@ function instalar() {
 /* 2) Carga los productos del catálogo antiguo desde el sitio publicado.
       Solo si la hoja Productos está vacía, para no pisar datos reales. */
 function importarSemilla() {
-  const url = 'https://seiler18.github.io/VentasMaker/data/catalogo.json';
+  const url = 'https://jesusseiler.com/VentasMaker/data/catalogo.json';
   if (leer_('productos').filas.length) throw new Error('Productos ya tiene datos; no se importa.');
   const datos = JSON.parse(UrlFetchApp.fetch(url).getContentText());
   const ahora = new Date();

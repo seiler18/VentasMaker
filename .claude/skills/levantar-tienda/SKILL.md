@@ -32,7 +32,7 @@ briefing se pregunta.
 ## 2. Repositorio y origen
 
 Cada tienda en su **propio origen**. Si se publica como otro proyecto de
-`seiler18.github.io`, comparte origen con todos los demás sitios de esa cuenta
+`jesusseiler.com`, comparte origen con todos los demás sitios de esa cuenta
 y un fallo en cualquiera puede leer la sesión del panel (hallazgo M5 de
 `SECURITY.md`). En orden de preferencia:
 
