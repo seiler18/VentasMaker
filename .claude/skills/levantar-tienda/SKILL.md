@@ -75,7 +75,8 @@ git grep -n -i -e "<nombre>" -e "<teléfono>" -e "<usuario del catálogo>" -e "/
 | `backend/Code.gs` → `instalar()` | los valores iniciales de Config (nombre, teléfono, dirección, ciudad, horario) |
 | `backend/Code.gs` → `importarSemilla()` | la `url` del `catalogo.json` publicado de la tienda nueva |
 | `vite.config.js` | `base` según el paso 2 |
-| `index.html` | `<title>`, `description`, `og:title`, `og:image` (URL absoluta) |
+| `index.html` | `<title>`, `description`, `canonical`, `og:title`, `og:url`, `og:image` (URL absoluta) |
+| `public/robots.txt`, `public/sitemap.xml` | la dirección de la tienda nueva. Si cuelga de una carpeta y no de un dominio propio, el `robots.txt` no se lee: se borra |
 | `404.html` | `<title>` y el número de WhatsApp del botón |
 | `public/img/logo.webp`, `portada.webp`, `public/favicon.png` | identidad (skill `optimizar-imagenes` de WebMaker para el peso) |
 | `src/styles/tokens.css` | paleta: **solo aquí** hay colores (`npm run check` lo exige) |
